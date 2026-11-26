@@ -1,0 +1,25 @@
+{
+  "name": "inventory-system",
+  "version": "1.0.0",
+  "description": "Serverless inventory management system using AWS Lambda and DynamoDB",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuukiiiss/inventory-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yuukiiiss/inventory-system/issues"
+  },
+  "homepage": "https://github.com/yuukiiiss/inventory-system#readme",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1178.0",
+    "@aws-sdk/lib-dynamodb": "^3.1178.0"
+  }
+}
